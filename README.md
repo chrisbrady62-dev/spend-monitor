@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="spend-monitor logo" width="160"/></p>
+
 # spend-monitor
 
 A personal-use script that pulls my own credit card and bank transactions twice a day via Plaid, stores them encrypted in a local SQLite database, and emails me a summary digest at 8am and 6pm Arizona time.
